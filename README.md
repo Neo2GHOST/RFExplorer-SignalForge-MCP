@@ -1,6 +1,10 @@
 # RF Explorer SignalForge MCP — AI control of the RF Explorer 6 GHz signal generator
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/rf-explorer-signal-generator-combo.jpg" alt="RF Explorer handheld RF signal generator (Signal Generator Combo)" width="420">
+</p>
+
+<p align="center"><sub>RF Explorer handheld RF signal generator (Signal Generator Combo) — the instrument this server was developed and tested on. Photo: Neo2GHOST.</sub></p>
 
 **RF Explorer SignalForge** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets an
 AI assistant use an **RF Explorer Signal Generator Combo** (100 kHz – 6 GHz, −60 … +15 dBm) as a programmable RF source
