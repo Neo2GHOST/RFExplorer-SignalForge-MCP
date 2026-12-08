@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rfexplorer-gen": {
+      "command": "C:\path\to\RFExplorer-SignalForge-MCP\.venv\Scripts\python.exe",
+      "args": ["-m", "rfexplorer_gen_mcp"],
+      "env": { "RFE_PORT": "auto", "RFE_MAX_POWER_DBM": "15" }
+    }
+  }
+}
